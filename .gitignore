@@ -1,0 +1,42 @@
+# General
+.env
+.DS_Store
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# Python / ML
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.jupyter/
+notebooks/.ipynb_checkpoints/
+data/*
+!data/.gitkeep
+models/*.pkl
+models/*.h5
+models/*.pt
+
+# Frontend (Vite / React)
+frontend/dist/
+frontend/build/
+frontend/node_modules/
+
+# Backend (Node.js)
+backend/node_modules/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
